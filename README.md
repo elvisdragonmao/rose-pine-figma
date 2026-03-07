@@ -7,30 +7,42 @@
 
 ## Usage
 
-### Step 1. Open the Design file
+### 1. Open the palette
 
-#### Method 1: Open from Figma Community
+#### Option A — Figma Community (recommended)
 
-Go to the [Rosé Pine Palette Figma Community page](https://www.figma.com/community/file/1611909580409586818), click "Open in Figma", and select a organization to duplicate the file to.
+1. Go to the Rosé Pine Palette page https://www.figma.com/community/file/1611909580409586818
+2. Click **Open in Figma**
+3. Duplicate the file to your organization drafts
 
-#### Method 2: Install Manually
+#### Option B — Manual import
 
-Download the `rose-pine.fig` file and import it into Figma.
+1. Download the `rose-pine.fig` file from this repository
+2. Open Figma
+3. Click **Import file**
+4. Upload the `.fig` file
 
-### Step 2: Publish Library (Optional)
+### 2. Publish as a library (optional)
+
+If you want to reuse Rosé Pine across multiple design files:
+
+1. Open the palette file
+2. Go to **Assets → Library**
+3. Click **Publish**
+
+After publishing, other files in the team can enable the library and use the colors as shared styles.
+
+> It will be saved in Assets → Library → Add more libraries → Teams
 
 ![Publish Library](publish-library.png)
 
-Now you can go to Assets > Library > Add more libraries > Teams and enable the Rosé Pine palette to use it in your designs.
-
-## Gallery
-
-![Figma Design Page](preview.png)
-
-## Thanks to
-
-- [Elvis Mao](https://github.com/elvisdragonmao)
-
 ## Contributing
 
-Modify Template, download file, and submit a PR with the new file.
+Contributions are welcome.
+
+If you want to update or improve the palette:
+
+1. Modify the Figma template
+2. Export the updated `.fig` file
+3. Replace the file in this repository
+4. Submit a Pull Request
